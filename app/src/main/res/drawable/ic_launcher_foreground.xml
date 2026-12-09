@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- faint full ring: the "track" -->
+    <path
+        android:pathData="M32.84,54 a20.24,20.24 0 1,0 40.48,0 a20.24,20.24 0 1,0 -40.48,0"
+        android:strokeColor="#33FFFFFF"
+        android:strokeWidth="6.44" />
+    <!-- almost complete progress ring -->
+    <path
+        android:pathData="M73.24,52.24 A20.24,20.24 0 1 1 54.84,33.84"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="6.44"
+        android:strokeLineCap="round" />
+    <!-- the check mark leaves the ring: "done" -->
+    <path
+        android:pathData="M42.04,54.92 L50.78,63.66 L74.24,38.36"
+        android:strokeColor="#FFFFB020"
+        android:strokeWidth="7.82"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

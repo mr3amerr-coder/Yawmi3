@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and older: only the data file and the language preference are backed up. -->
+<full-backup-content>
+    <include domain="file" path="yawmi_data.json" />
+    <include domain="sharedpref" path="yawmi_prefs.xml" />
+</full-backup-content>
